@@ -15,7 +15,7 @@ author 'Realplay Scrips'
 
 description 'Standalone job armory: shared storages + quartermaster loadouts, built on rps_lib (any map)'
 
-version     '1.0.0'
+version     '1.0.1'
 
 --[[
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
