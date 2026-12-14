@@ -48,3 +48,7 @@ escrow_ignore {
 --[[
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 --]]
+rps_repo 'rps_armory'
+
+-- RealPlay Scripts update checker
+server_script 'rps_version.lua'
